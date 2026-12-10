@@ -1,0 +1,20 @@
+# Virtual environments
+myenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data & Models (too large for GitHub)
+data/raw/*.csv
+models/*.joblib
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Operating System
+.DS_Store
+Thumbs.db
